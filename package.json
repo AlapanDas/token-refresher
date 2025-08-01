@@ -1,0 +1,47 @@
+{
+  "name": "@alapandas03/token-refresher",
+  "version": "1.0.4",
+  "description": "A service for handling API requests with token refresh capabilities",
+  "main": "main.js",
+  "scripts": {
+    "test": "exit 0"
+  },
+  "keywords": [
+    "api",
+    "stream",
+    "service",
+    "token-refresh",
+    "axios",
+    "refreshtoken",
+    "accesstoken"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.11.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AlapanDastoken-refresher.git"
+  },
+  "bugs": {
+    "url": "https://github.com/AlapanDastoken-refresher/issues"
+  },
+  "homepage": "https://github.com/AlapanDastoken-refresher#readme",
+  "files": [
+    "main.js",
+    "README.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "axios-mock-adapter": "^2.1.0",
+    "jest": "^30.0.5",
+    "jest-environment-jsdom": "^30.0.0"
+  },
+  "jest": {
+    "testEnvironment": "jsdom"
+  }
+}
